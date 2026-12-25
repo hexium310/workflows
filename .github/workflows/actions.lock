@@ -3,25 +3,17 @@
 # Docs: https://gh.io/actions-lockfile
 version: 'v0.0.3'
 workflows:
-    '.github/actions/bump/action.yml':
-        - 'actions/checkout@v7.0.1'
-        - 'taiki-e/install-action@v2.90.0'
     '.github/workflows/bump.yml':
         - 'actions/checkout@v7.0.1'
-        - 'taiki-e/install-action@v2.87.3'
+        - 'taiki-e/install-action@v2.91.6'
 dependencies:
     'actions/checkout@v7.0.1':
         ref: 'v7.0.1'
         commit: 'sha1-3d3c42e5aac5ba805825da76410c181273ba90b1'
         owner_id: 44036562
         repo_id: 197814629
-    'taiki-e/install-action@v2.87.3':
-        ref: 'v2.87.3'
-        commit: 'sha1-0758d235715de2f3551eacc980d9ae8fce9342c3'
-        owner_id: 43724913
-        repo_id: 442947557
-    'taiki-e/install-action@v2.90.0':
-        ref: 'v2.90.0'
-        commit: 'sha1-b80e2bb2635f28eb98b9fce1e2f0887e1535c6b2'
+    'taiki-e/install-action@v2.91.6':
+        ref: 'v2.91.6'
+        commit: 'sha1-cb21635faa06ceaf680d847699fdb2eecaf38b39'
         owner_id: 43724913
         repo_id: 442947557
