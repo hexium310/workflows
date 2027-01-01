@@ -5,15 +5,15 @@ version: 'v0.0.3'
 workflows:
     '.github/workflows/bump.yml':
         - 'actions/checkout@v7.0.1'
-        - 'taiki-e/install-action@v2.91.7'
+        - 'taiki-e/install-action@v2.91.13'
 dependencies:
     'actions/checkout@v7.0.1':
         ref: 'v7.0.1'
         commit: 'sha1-3d3c42e5aac5ba805825da76410c181273ba90b1'
         owner_id: 44036562
         repo_id: 197814629
-    'taiki-e/install-action@v2.91.7':
-        ref: 'v2.91.7'
-        commit: 'sha1-4fead11d320dd82fe0017341561c0da863a5896b'
+    'taiki-e/install-action@v2.91.13':
+        ref: 'v2.91.13'
+        commit: 'sha1-fe39cc19c8f6b1bc171c48a13a5da942d7cdecbd'
         owner_id: 43724913
         repo_id: 442947557
